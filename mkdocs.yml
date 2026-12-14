@@ -1,6 +1,6 @@
 site_name: 开源软件开发课程文档
 site_description: 基于MkDocs构建的课程实践网站
-site_url: https://luckyyzhxy.github.io/my-docs/
+site_url: https://luckyyzhxy.github.io/
 theme:
   name: material
 
