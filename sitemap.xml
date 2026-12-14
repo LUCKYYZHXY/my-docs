@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://luckyyzhxy.github.io/my-docs/</loc>
+         <loc>https://luckyyzhxy.github.io/</loc>
          <lastmod>2026-12-14</lastmod>
     </url>
     <url>
-         <loc>https://luckyyzhxy.github.io/my-docs/about/</loc>
+         <loc>https://luckyyzhxy.github.io/about/</loc>
          <lastmod>2026-12-14</lastmod>
     </url>
     <url>
-         <loc>https://luckyyzhxy.github.io/my-docs/api/</loc>
+         <loc>https://luckyyzhxy.github.io/api/</loc>
          <lastmod>2026-12-14</lastmod>
     </url>
     <url>
-         <loc>https://luckyyzhxy.github.io/my-docs/guide/</loc>
+         <loc>https://luckyyzhxy.github.io/guide/</loc>
          <lastmod>2026-12-14</lastmod>
     </url>
 </urlset>
